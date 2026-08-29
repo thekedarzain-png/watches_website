@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#f3f4f6"/>
+  <rect x="220" y="120" width="360" height="260" rx="60" fill="#ffffff" stroke="#cbd5e1" stroke-width="8"/>
+  <rect x="300" y="180" width="200" height="140" rx="20" fill="#0f172a"/>
+  <circle cx="400" cy="250" r="44" fill="#f8fafc"/>
+  <rect x="370" y="150" width="60" height="40" rx="8" fill="#94a3b8"/>
+  <text x="400" y="430" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" fill="#334155">Watch Placeholder</text>
+</svg>

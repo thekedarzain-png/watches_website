@@ -1,0 +1,221 @@
+body {
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background: #eef2ff;
+    color: #111827;
+}
+
+.hero-section {
+    background: linear-gradient(135deg, #0b1120 0%, #0d6efd 50%, #6f42c1 100%);
+    color: #f8fafc;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-section::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.35);
+}
+
+.hero-section .container,
+.hero-section .row,
+.hero-section h1,
+.hero-section p,
+.hero-section .btn {
+    position: relative;
+    z-index: 1;
+}
+
+.card {
+    border: none;
+    border-radius: 1rem;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 22px 45px rgba(15, 23, 42, 0.12);
+}
+
+.card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+}
+
+.section-title {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    position: relative;
+    padding-left: 1rem;
+    margin-bottom: 1.5rem;
+    font-size: 1.3rem;
+    font-weight: 700;
+}
+
+.section-title::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 4px;
+    height: 100%;
+    background: #0d6efd;
+    border-radius: 2px;
+}
+
+.btn-warning {
+    background: linear-gradient(90deg, #f59e0b, #d97706);
+    border-color: transparent;
+    color: #111827;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.btn-warning:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 12px 24px rgba(217, 119, 6, 0.22);
+}
+
+.btn-outline-light {
+    color: #fff;
+    border-color: rgba(255, 255, 255, 0.8);
+}
+
+.btn-outline-light:hover {
+    color: #111827;
+    background: #fff;
+}
+
+.btn-outline-dark.active,
+.btn-outline-dark:active,
+.btn-outline-dark.active:hover,
+.btn-outline-dark:active:hover {
+    background: #111827;
+    color: #fff;
+    border-color: #111827;
+}
+
+.input-group.input-group-lg {
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.input-group.input-group-lg .form-control {
+    min-height: 56px;
+}
+
+.footer {
+    background: #0f172a;
+}
+
+footer p,
+footer a {
+    color: #cbd5e1;
+}
+
+footer a:hover {
+    color: #fff;
+}
+
+.navbar {
+    background: linear-gradient(90deg, rgba(15, 23, 42, 0.98), rgba(30, 58, 138, 0.95));
+}
+
+.navbar-brand {
+    letter-spacing: 0.04em;
+}
+
+.navbar-nav .nav-link {
+    color: rgba(255, 255, 255, 0.92);
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+    color: #fff;
+}
+
+.bg-dark {
+    background-color: #0f172a !important;
+}
+
+.text-light {
+    color: #e2e8f0 !important;
+}
+
+@media (max-width: 991px) {
+    .hero-section {
+        padding-top: 4rem;
+        padding-bottom: 4rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero-section h1 {
+        font-size: 2rem;
+        line-height: 1.2;
+    }
+}
+
+.contact-page .card {
+    border-radius: 1.5rem;
+}
+
+.contact-page .contact-form-card {
+    border-radius: 2rem;
+    overflow: hidden;
+}
+
+.contact-page .contact-form-card .form-control {
+    min-height: 62px;
+    border-radius: 1rem;
+    border: 1px solid #e6e8eb;
+    background: #f8fafc;
+}
+
+.contact-page .contact-form-card .form-floating > .form-control,
+.contact-page .contact-form-card .form-floating > .form-control:focus {
+    height: auto;
+    padding: 1.5rem 1rem 0.75rem;
+}
+
+.contact-page .contact-form-card .form-floating label {
+    padding: 1rem 1rem 0.5rem;
+    color: #6b7280;
+}
+
+.contact-page .contact-form-card .form-control:focus {
+    box-shadow: 0 0 0 0.15rem rgba(245, 158, 11, 0.15);
+    border-color: #f59e0b;
+}
+
+.contact-page .contact-form-card .btn {
+    min-width: 180px;
+}
+
+.contact-page .contact-form-card .alert {
+    border-radius: 1rem;
+}
+
+.contact-page .icon-wrapper {
+    width: 44px;
+    height: 44px;
+    border-radius: 14px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.contact-page .bg-white {
+    background: #ffffff;
+}
+
+@media (min-width: 992px) {
+    .contact-page .contact-form-card .bg-dark {
+        border-top-right-radius: 0;
+        border-bottom-right-radius: 0;
+    }
+}
+
